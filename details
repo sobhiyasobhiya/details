@@ -1,0 +1,18 @@
+public class Main {
+  public static void main(String[] args) {
+  
+    System.out.println("1.name : sobhiya.s");
+    System.out.println("2.clg.name : vicas");
+    System.out.println("3.roll.no: 24upa04032");
+    System.out.println("4.blood group : ab+");
+    System.out.println("5.place:elayampalayam");
+    System.out.println("6.mobile.no : 8248992186");
+    System.out.println("7.father's name: senthilkumar.s");
+    System.out.println("8.mother's name: shanthira");
+    
+    
+    
+    
+    
+   }
+ }   
